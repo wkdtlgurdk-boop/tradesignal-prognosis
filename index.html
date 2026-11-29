@@ -264,7 +264,7 @@ footer p { margin: 0 0 8px; }
     return [
       { key: 'period', label: '기간', options: [['all', '전체'], ['30', '1개월'], ['90', '3개월']] },
       { key: 'regime', label: '장세', options: [['all', '전체'], ...REGIMES.map(x => [x, x])] },
-      { key: 'pattern', label: '차트', options: [['all', '전체'], ['추세추종', '추세추종'], ['눌림목', '눌림목'], ['20일선 회복', '20일선 회복'], ['none', '미부합']] },
+      { key: 'pattern', label: '차트', options: [['all', '전체'], ['추세추종', '추세추종'], ['눌림목', '눌림목'], ['20일선 회복', '20일선 회복'], ['테마 재부각', '테마 재부각'], ['재부각 눌림', '재부각 눌림'], ['none', '미부합']] },
       { key: 'combo', label: '신호', options: [['all', '전체'], ...combos.map(c => [c, c])] },
     ];
   }
